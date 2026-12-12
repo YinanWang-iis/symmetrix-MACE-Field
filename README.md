@@ -24,6 +24,20 @@ ML-IAP (`pair_style mliap unified`, fp32, cuEquivariance).
 
 The GPU was shared with another job during the benchmark, so absolute numbers are indicative.
 
+### Comparison with other MACE engines
+
+Single-point speed on one RTX 3090, against [TurboMACE](https://github.com/SMTG-Bham/TurboMACE),
+[Symmetrix-XL](https://github.com/bonan-group/symmetrix-xl) and mace-torch + cuEquivariance, all in fp32:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/macefield/speed_comparison_dark.png">
+  <img src="docs/macefield/speed_comparison.png" width="90%" alt="ns/day versus number of atoms for four MACE engines">
+</picture>
+
+In fp32 this repo was 1.8–2.2× faster than TurboMACE, 2.5–4× faster than Symmetrix-XL (from 512 atoms up) and
+27–108× faster than mace-torch + cuEquivariance. Setup, tables, accuracy and feature support:
+[docs/macefield/engine_comparison.md](docs/macefield/engine_comparison.md).
+
 ---
 
 # Symmetrix
