@@ -34,6 +34,11 @@ Single-point speed on one RTX 3090, against [TurboMACE](https://github.com/SMTG-
   <img src="docs/macefield/speed_comparison.png" width="90%" alt="ns/day versus number of atoms for four MACE engines">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/macefield/speedup_dark.png">
+  <img src="docs/macefield/speedup.png" width="90%" alt="Speed-up of this repository, TurboMACE and Symmetrix-XL over mace-torch + cuEquivariance">
+</picture>
+
 In fp32 this repo was 1.8–2.2× faster than TurboMACE, 2.5–4× faster than Symmetrix-XL (from 512 atoms up) and
 27–108× faster than mace-torch + cuEquivariance. Setup, tables, accuracy and feature support:
 [docs/macefield/engine_comparison.md](docs/macefield/engine_comparison.md).
