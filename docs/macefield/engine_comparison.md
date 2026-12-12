@@ -13,8 +13,11 @@ All four engines were run in one session on the same GPU, with the same structur
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="speedup_dark.png">
-  <img src="speedup.png" alt="Speed-up of this repository over each other engine versus number of atoms">
+  <img src="speedup.png" alt="Speed-up of this repository, TurboMACE and Symmetrix-XL over mace-torch + cuEquivariance versus number of atoms">
 </picture>
+
+The first figure shows throughput. The second shows how many times faster each dedicated engine is than
+mace-torch + cuEquivariance (set to 1) on the same structures.
 
 ## Summary
 
